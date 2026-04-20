@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gotogether/static/css/main.19d299f7.css",
+    "main.js": "/gotogether/static/js/main.e4b94216.js",
+    "static/js/453.fd85008f.chunk.js": "/gotogether/static/js/453.fd85008f.chunk.js",
+    "index.html": "/gotogether/index.html",
+    "main.19d299f7.css.map": "/gotogether/static/css/main.19d299f7.css.map",
+    "main.e4b94216.js.map": "/gotogether/static/js/main.e4b94216.js.map",
+    "453.fd85008f.chunk.js.map": "/gotogether/static/js/453.fd85008f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.19d299f7.css",
+    "static/js/main.e4b94216.js"
+  ]
+}
